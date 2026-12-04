@@ -1,17 +1,23 @@
 <!DOCTYPE html>
 <html>
-    <header>
+    <head>
         <title>Kardzer Clock</title>
+        <link rel="icon" href="Untitled_1_.ico">
         <link rel="stylesheet" href="style.css">
-    </header>
+    </head>
     <div>
-
-
         <u><text id="date" style="font-size: 200%;"></text></u><br>
         <text id="time" style="font-size: 400%;"></text><sub id="second"></sub><br>
-        <input id="hourT" value="0"><input id="minuteT" value="0"><input id="secondT" value="0"><br>
-        <button onclick="setTimer()">Add</button><br>
+        <input placeholder="Hours" id="hourT">
+        <input placeholder="Minutes" id="minuteT">
+        <input placeholder="Seconds" id="secondT">
+        <br>
+        <button onclick="setTimer()">Set Timer</button><br>
         <text id="percent"></text>
+        <br>
+        <input placeholder="pay" id="pay"><br>
+        <text id="paytext"></text><br>
+        <button onclick="setPay()">Set Pay</button>
     </div>
     <footer>
         <input id="checker" type="checkbox">
